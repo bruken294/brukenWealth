@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Bruken Wealth
+## Notes: What your bags, bank and coin are worth, by Auctionator's prices, with the gold gained or lost each hour and day.
+## Author: Bruken
+## Version: 0.1.0
+## Category: Auctions
+## SavedVariables: BrukenWealthDB
+## OptionalDeps: Auctionator
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## AddonCompartmentFunc: BrukenWealth_OnAddonCompartmentClick
+
+# Core
+Core\Init.lua
+Core\Prices.lua
+Core\Scan.lua
+Core\Ledger.lua
+
+# UI
+UI\Widgets.lua
+UI\Chart.lua
+UI\Window.lua
+UI\MiniBar.lua
+
+# Events
+Core\Events.lua
