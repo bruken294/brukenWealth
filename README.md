@@ -2,6 +2,8 @@
 
 An addon for WoW Forever that shows what your bags, bank and coin are worth, and how much gold you gained or lost each hour and day. Auction prices come from your own [Auctionator](https://www.curseforge.com/wow/addons/auctionator) scans.
 
+**[Download Bruken Wealth 0.1.0](https://github.com/bruken294/brukenWealth/releases/download/v0.1.0/BrukenWealth-0.1.0.zip)**
+
 ![Bruken Wealth screenshot](docs/screenshot.png)
 
 ## What it shows
@@ -15,7 +17,7 @@ An addon for WoW Forever that shows what your bags, bank and coin are worth, and
 ## Install
 
 1. Close the game.
-2. Download `BrukenWealth-0.1.0.zip` from [Releases](https://github.com/bruken294/brukenWealth/releases). Don't use "Code > Download ZIP" or the "Source code" files: their folder has the wrong name and the addon won't load.
+2. Download [BrukenWealth-0.1.0.zip](https://github.com/bruken294/brukenWealth/releases/download/v0.1.0/BrukenWealth-0.1.0.zip). Don't use "Code > Download ZIP" or the "Source code" files: their folder has the wrong name and the addon won't load.
 3. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `AddOns\BrukenWealth\BrukenWealth.toc`.
 4. Install Auctionator too. Bruken Wealth runs without it, but then has only vendor prices.
 
