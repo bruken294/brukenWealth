@@ -2,7 +2,7 @@
 
 An addon for WoW Forever that shows what your bags, bank and coin are worth, and how much gold you gained or lost each hour and day. Auction prices come from your own [Auctionator](https://www.curseforge.com/wow/addons/auctionator) scans.
 
-<img width="1700" height="1638" alt="Bruken Wealth screenshot" src="https://github.com/user-attachments/assets/67a47d38-cc01-473a-a827-1504d061713a" />
+![Bruken Wealth screenshot](docs/screenshot.png)
 
 ## What it shows
 
